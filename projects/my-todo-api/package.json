@@ -1,0 +1,22 @@
+{
+  "name": "my-todo-api",
+  "version": "1.0.0",
+  "description": "一个基于 Express 的 Todo REST API 示例（数据存储在内存中）",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "express",
+    "rest-api",
+    "todo"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
